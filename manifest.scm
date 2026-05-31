@@ -6,4 +6,4 @@
              (gnu packages video)
              (gnu packages tmux))
 
-(specifications->manifest '("gimp" "icecat" "git" "github-cli" "ffmpeg" "tmux"))
+(specifications->manifest '("gimp" "icecat" "git" "github-cli" "ffmpeg" "tmux" "fastfetch"))
